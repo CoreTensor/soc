@@ -20,6 +20,7 @@ rtl/                 SoC sources
 tests/vunit/         component testbenches;  tests/i686_soc/ integration test + rules
 sources.mk           compile-order manifest; soc.mk project rules; Makefile thin entry point
 rtl-build/ common/ pc/ flash/ jg86/ eth/ usb/ gpu/   pinned submodules (flat)
+DESIGN.md            architecture, memory map, block briefs;  ROADMAP.md planned work
 ```
 
 All dependencies are direct, flat submodules; their own nested submodules
