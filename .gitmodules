@@ -1,0 +1,27 @@
+# SPDX-FileCopyrightText: 2026 CoreTensor Inc.
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+#
+[submodule "rtl-build"]
+	path = rtl-build
+	url = https://github.com/CoreTensor/rtl-build.git
+[submodule "common"]
+	path = common
+	url = https://github.com/CoreTensor/common.git
+[submodule "pc"]
+	path = pc
+	url = https://github.com/CoreTensor/pc.git
+[submodule "flash"]
+	path = flash
+	url = https://github.com/CoreTensor/flash.git
+[submodule "jg86"]
+	path = jg86
+	url = https://github.com/CoreTensor/jg86.git
+[submodule "eth"]
+	path = eth
+	url = https://github.com/CoreTensor/eth.git
+[submodule "usb"]
+	path = usb
+	url = https://github.com/CoreTensor/usb.git
+[submodule "gpu"]
+	path = gpu
+	url = https://github.com/CoreTensor/gpu.git
