@@ -58,7 +58,7 @@ git clone https://github.com/CoreTensor/soc.git
 cd soc
 make setup              # pinned submodules (non-recursive)
 make check-soc          # 11 component testbenches
-make i686-soc-tests     # i686 SoC integration (see Known issues)
+make i686-soc-tests     # i686 SoC integration (builds work/boot/boot_code.hex with nasm)
 make check-pins         # report submodules pinning different shared-dependency versions
 ```
 
@@ -69,14 +69,10 @@ that jg86 itself gitignores).
 
 ## Validation status
 
-- Simulation: 11/11 component testbenches pass. The full i686 SoC source
-  set (jg86, soc, pc, gpu, usb, eth, flash) analyzes cleanly.
-- **Known issue (inherited from g6, unchanged):** the i686 SoC integration
-  test does not run. `tb_i686_soc` passes `G_BOOT_HEX =>
-  "../../rtl/soc/boot_code.hex"`, a path outside the repository, and no make
-  rule assembles `rtl/boot_code.asm` into that hex file (nasm +
-  `tools/asm2hex.py`). Consequently `make check` fails at the integration
-  step, exactly as g6's `check-i686-soc` did.
+- Simulation: 11/11 component testbenches pass, and the i686 SoC
+  integration test (`tb_i686_soc`: the full jg86 + soc + pc + gpu + usb +
+  eth + flash source set; core 0 boots from the ROM image and halts) passes
+  in ~7 s at ~4.3 GB. Both run in CI.
 - Not FPGA- or silicon-validated as an integrated SoC.
 
 ## License

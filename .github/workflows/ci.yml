@@ -44,16 +44,13 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends ghdl
+          sudo apt-get install -y --no-install-recommends ghdl nasm
 
       - name: Tool and dependency versions
         run: make doctor
 
-      - name: SoC component tests
-        run: make check-soc
-
-      - name: i686 SoC source-set lint
-        run: make lint-i686-soc
+      - name: make check (SoC component tests + i686 SoC integration test)
+        run: make check
 
       - name: Submodule pin consistency
         run: make check-pins

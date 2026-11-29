@@ -31,7 +31,7 @@ repository does.
 
 ```bash
 make check-soc                    # component unit tests
-make i686-soc-tests               # i686 SoC integration (currently fails: see README Known issues)
+make i686-soc-tests               # i686 SoC integration (needs nasm for the boot ROM image)
 make check                        # both
 make check GPU=../gpu JG86=../jg86 RTL_BUILD=../rtl-build   # live dependency checkouts
 ```
