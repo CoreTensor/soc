@@ -5,7 +5,7 @@
 -- VHDL-2008
 --
 -- Shared types and constants for homogeneous multi-core SoC configurations.
--- Used by both i686_soc_top and spirit_soc_top.
+-- Used by i686_soc_top.
 
 library ieee;
 use ieee.std_logic_1164.all;
