@@ -15,8 +15,7 @@
 ;   3. Halts
 ;
 ; Assemble with:
-;   nasm -f bin -o rtl/boot_code.bin rtl/boot_code.asm
-;   python3 tools/asm2hex.py rtl/boot_code.bin > rtl/boot_code.hex
+;   make work/boot/boot_code.hex   (nasm -f bin, then tools/asm2hex.py)
 
 BITS 16
 ORG 0x0000              ; Base of ROM image (maps to 0xFFFF0000)
