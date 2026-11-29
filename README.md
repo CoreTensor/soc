@@ -18,7 +18,7 @@ own tests run in its own repository; here run the SoC component tests and
 the i686 SoC integration test.
 
 Architecture, memory map and block descriptions: [DESIGN.md](DESIGN.md).
-Planned work: [ROADMAP.md](ROADMAP.md).
+Planned work: [ROADMAP.md](ROADMAP.md). Known bugs: [BUGS.md](BUGS.md).
 
 ## Blocks (`rtl/`)
 
