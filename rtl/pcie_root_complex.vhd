@@ -3,7 +3,7 @@
 --
 -- File: pcie_root_complex.vhd
 -- Standard: VHDL-2008
--- PCIe Root Complex for G6 SoC
+-- PCIe Root Complex for CoreTensor SoC
 --
 -- This is NOT real PCIe - no TLPs, no LTSSM, no physical layer.
 -- It provides:

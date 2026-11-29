@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-S-2.0
 --
--- G6 SoC Control Module (N-Core Version)
+-- CoreTensor SoC Control Module (N-Core Version)
 -- VHDL-2008
 --
 -- Memory-mapped control registers at 0xA000_0000:

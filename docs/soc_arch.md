@@ -3,11 +3,17 @@ SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 SPDX-License-Identifier: CERN-OHL-S-2.0
 -->
 
-# G6 SoC Architecture
+# CoreTensor SoC Architecture
+
+> Note: written in the g6 monorepo. In the CoreTensor repositories this
+> repository holds the i686 SoC; the RISC-V multi-core wrapper
+> (`spirit_soc_top.vhd`) lives in the spirit repository and does not use
+> `soc_infra`, and the heterogeneous `soc_top.vhd` described below no longer
+> exists.
 
 ## Overview
 
-G6 provides two separate SoC designs:
+The g6 monorepo provided two separate SoC designs:
 
 1. **i686 SoC** - 32-bit multi-core i686 (`i686_soc_top.vhd`)
 2. **RISC-V 64 SoC** - 64-bit multi-core RISC-V (`spirit_soc_top.vhd`)

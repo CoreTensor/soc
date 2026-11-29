@@ -1,7 +1,7 @@
 ; SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 ; SPDX-License-Identifier: CERN-OHL-S-2.0
 ;
-; G6 Minimal Boot ROM - Real Mode
+; CoreTensor Minimal Boot ROM - Real Mode
 ; VHDL-2008 SoC Phase 3 Test
 ;
 ; Assembled at 0xFFFF0000, entry at 0xFFF0

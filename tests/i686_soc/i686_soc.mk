@@ -75,7 +75,17 @@ $(JG86_DIR)/rtl/decode_rom.vhd $(JG86_DIR)/rtl/uop_rom.vhd: $(JG86_DIR)/rtl/isad
 $(JG86_DIR)/rtl/fpu_ucode_pkg.vhd $(JG86_DIR)/rtl/fpu_ucode_rom.vhd: $(wildcard $(JG86_DIR)/tools/fpu_ucode/*.py)
 	python3 $(JG86_DIR)/tools/fpu_ucode/cli.py gen -o $(JG86_DIR)/rtl/ --builtin
 
-lint-i686-soc i686-soc-tests _check-i686-soc-integ: $(JG86_GEN)
+# Boot ROM image for tb_i686_soc: real-mode boot code assembled with nasm,
+# converted to one 128-bit word per line (the format boot_rom reads).
+I686_BOOT_HEX := work/boot/boot_code.hex
+
+$(I686_BOOT_HEX): rtl/boot_code.asm tools/asm2hex.py
+	@mkdir -p $(dir $@)
+	nasm -f bin -o $(@:.hex=.bin) $<
+	python3 tools/asm2hex.py $(@:.hex=.bin) $@
+
+lint-i686-soc: $(JG86_GEN)
+i686-soc-tests _check-i686-soc-integ: $(JG86_GEN) $(I686_BOOT_HEX)
 
 # g6's check-i686-soc also ran every core's own checks; those now run in
 # each core's repository.

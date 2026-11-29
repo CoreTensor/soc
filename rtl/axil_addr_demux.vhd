@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-S-2.0
 --
--- G6 AXI4-Lite 1:2 Address Demux
+-- CoreTensor AXI4-Lite 1:2 Address Demux
 -- VHDL-2008
 --
 -- Routes AXI4-Lite transactions to one of two downstream slaves
