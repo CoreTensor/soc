@@ -16,8 +16,8 @@ This repository consumes the cores as pinned submodules: `jg86`, `pc`,
 own tests run in its own repository; here run the SoC component tests and
 the i686 SoC integration test.
 
-Architecture notes and memory map: [docs/architecture.md](docs/architecture.md),
-[docs/soc_arch.md](docs/soc_arch.md).
+Architecture, memory map and block descriptions: [DESIGN.md](DESIGN.md).
+Planned work: [ROADMAP.md](ROADMAP.md).
 
 ## Blocks (`rtl/`)
 
