@@ -9,15 +9,16 @@ SoC integration in VHDL-2008: the shared multi-core infrastructure (AXI4
 crossbar, boot ROM, SoC control, coherency snoop broadcast, interrupt
 controllers, PCIe root complex and device subsystem) and the **i686 SoC**:
 1–4 jg86 cores with the legacy PC platform, GPU, xHCI USB and Ethernet as
-PCIe devices, and QSPI boot flash.
+PCIe devices. `soc_infra` can boot from QSPI XIP flash instead of the boot
+ROM (`G_ENABLE_FLASH_XIP`); the i686 SoC uses the boot ROM.
 
 This repository consumes the cores as pinned submodules: `jg86`, `pc`,
 `gpu`, `usb`, `eth`, `flash`, plus `common` and `rtl-build`. Each core's
 own tests run in its own repository; here run the SoC component tests and
 the i686 SoC integration test.
 
-Architecture notes and memory map: [docs/architecture.md](docs/architecture.md),
-[docs/soc_arch.md](docs/soc_arch.md).
+Architecture, memory map and block descriptions: [DESIGN.md](DESIGN.md).
+Planned work: [ROADMAP.md](ROADMAP.md). Known bugs: [BUGS.md](BUGS.md).
 
 ## Blocks (`rtl/`)
 

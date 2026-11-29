@@ -33,7 +33,6 @@ check: check-soc _check-i686-soc-integ
 lint: lint-soc lint-i686-soc
 
 clean: clean-work
-	rm -f rtl/boot_code.bin rtl/boot_code.hex
 
 help::
 	@echo "soc targets:"
