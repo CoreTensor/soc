@@ -6,7 +6,7 @@
 --
 -- Shared infrastructure for homogeneous multi-core SoC configurations.
 -- Contains: AXI crossbar, DRAM, Boot ROM, SoC Control, PCI Subsystem.
--- Used by both i686_soc_top and spirit_soc_top.
+-- Used by i686_soc_top.
 --
 -- Memory Map (40-bit physical):
 --   0x00_0000_0000 - 0x00_7FFF_FFFF : DRAM (configurable size)
