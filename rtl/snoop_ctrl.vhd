@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-S-2.0
 --
--- G6 Snoop Broadcast Controller
+-- CoreTensor Snoop Broadcast Controller
 -- VHDL-2008
 --
 -- Monitors AXI write handshakes from each core and broadcasts invalidation

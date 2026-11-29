@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-S-2.0
 --
--- G6 SoC Shared Infrastructure
+-- CoreTensor SoC Shared Infrastructure
 -- VHDL-2008
 --
 -- Shared infrastructure for homogeneous multi-core SoC configurations.

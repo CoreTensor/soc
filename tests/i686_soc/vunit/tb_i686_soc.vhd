@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-S-2.0
 --
--- G6 i686 Homogeneous SoC Testbench
+-- i686 Homogeneous SoC Testbench
 -- VHDL-2008
 --
 -- Tests dual-core i686 SoC:

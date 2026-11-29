@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-S-2.0
 --
--- G6 i686 Homogeneous Multi-Core SoC Top Level
+-- i686 Homogeneous Multi-Core SoC Top Level
 -- VHDL-2008
 --
 -- Configurable 1-4 core i686 SoC using shared infrastructure.

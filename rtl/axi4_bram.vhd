@@ -1,7 +1,7 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-S-2.0
 --
--- G6 AXI4-Full BRAM Slave
+-- CoreTensor AXI4-Full BRAM Slave
 -- VHDL-2008
 --
 -- Single-port BRAM with AXI4-Full interface (128-bit data, 64-bit address).

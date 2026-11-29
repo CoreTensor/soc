@@ -6,7 +6,7 @@
 -- Parameterized AXI4 Crossbar Package
 --
 -- Defines types and utilities for building parameterized NxM AXI4 crossbars.
--- Supports the G6 SoC's 64-bit address, 128-bit data bus configuration.
+-- Supports the CoreTensor SoC's 64-bit address, 128-bit data bus configuration.
 
 library ieee;
 use ieee.std_logic_1164.all;
@@ -83,7 +83,7 @@ package axi4_xbar_pkg is
     ) return natural;
 
     ---------------------------------------------------------------------------
-    -- G6 SoC Memory Map Constants (for default configuration)
+    -- CoreTensor SoC Memory Map Constants (for default configuration)
     ---------------------------------------------------------------------------
 
     -- Slave indices

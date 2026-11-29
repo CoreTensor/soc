@@ -10,7 +10,7 @@
 --
 -- Features:
 --   - Priority-based arbitration with round-robin tie-breaking
---   - Address-based slave decode (G6 SoC memory map)
+--   - Address-based slave decode (CoreTensor SoC memory map)
 --   - Transaction ID routing for responses
 --   - Single outstanding transaction per master (simplified)
 
@@ -63,7 +63,7 @@ architecture rtl of axi4_xbar is
     signal m_ar_slave_sel : slave_sel_array_t;
     signal m_aw_slave_sel : slave_sel_array_t;
 
-    -- Extended address decode function (matches G6 memory map)
+    -- Extended address decode function (matches CoreTensor memory map)
     function decode_slave_ext(addr : std_logic_vector(63 downto 0)) return natural is
     begin
         -- CLINT: 0x0200_0000 - 0x0200_FFFF (64KB, RISC-V SiFive standard)
