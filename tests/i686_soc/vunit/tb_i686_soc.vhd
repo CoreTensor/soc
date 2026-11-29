@@ -20,7 +20,7 @@ use std.textio.all;
 entity tb_i686_soc is
     generic (
         -- Path to boot ROM hex file
-        G_BOOT_HEX : string := "../../rtl/soc/boot_code.hex";
+        G_BOOT_HEX : string := "work/boot/boot_code.hex";  -- built by make (i686_soc.mk)
         -- Path to DRAM preload hex file
         G_DRAM_HEX : string := "";
         -- Number of cores to test
